@@ -1,0 +1,33 @@
+/* Simple test to see if Tailwind is working */
+.test-tailwind {
+  background-color: #3b82f6; /* bg-blue-500 */
+  color: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin: 1rem;
+}
+
+.test-tailwind h1 {
+  font-size: 1.875rem; /* text-3xl */
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.test-tailwind .card {
+  background-color: #f3f4f6; /* bg-gray-100 */
+  padding: 1rem;
+  margin: 0.5rem 0;
+  border-radius: 0.25rem;
+}
+
+.test-tailwind .blue-card {
+  background-color: #dbeafe; /* bg-blue-100 */
+}
+
+.test-tailwind .green-card {
+  background-color: #dcfce7; /* bg-green-100 */
+}
+
+.test-tailwind .purple-card {
+  background-color: #f3e8ff; /* bg-purple-100 */
+}
